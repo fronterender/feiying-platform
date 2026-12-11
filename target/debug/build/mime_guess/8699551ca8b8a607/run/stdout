@@ -1,1 +1,0 @@
-cargo:rustc-env=MIME_TYPES_GENERATED_PATH=/Users/bytedance/projects/platform/target/debug/build/mime_guess/8699551ca8b8a607/out/mime_types_generated.rs
